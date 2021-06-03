@@ -1,11 +1,10 @@
-
 # Computer Science
 
 ^(This page is still under construction.)
 
-Please read through the entire wiki page. If there are any broken links, please DM u/cherrychemist.
+^(Please read through the entire wiki page. If there are any broken links, please DM u/cherrychemist.)
 
-It's a common misconception to focus on finding internships during the first few years at a community college, instead you should focus on two things:
+Many people think that they should only focus on finding internships during their first few years at a community college. While that can be useful, it is also incredibly helpful to focus on the following things:
 
 1. Networking
 2. Build a portfolio of projects [Github](https://github.com/).
@@ -65,7 +64,7 @@ You can accomplish all three things if you go to HACKATHONS. Complete your proje
     - ENGR37/Any advanced programming class(41B, 29, 9, etc)    
     - GE
 
-**What is a GE (General education) class?** Usually some colleges require you to complete a path called IGETC. Luckily a lot of classes like physics, and math cover some IGETC requirements, but the ones that you need to take are: 3 Arts and Humanities, 3 Social and behavioral science, 1 Life science, and if you are planning on a CSU, do Comm1. You can play around with the schedule a bit, but that's usually what most CS majors take.
+**What is a GE (General education) class?** Usually some colleges require you to complete a path called IGETC. Luckily a lot of classes like physics, and math cover some IGETC requirements, but the ones that you need to take are: 3 Arts and Humanities, 3 Social and behavioral science, 1 Life science, and if you are planning on a CSU, do Comm1. You can play around with the schedule a bit, but that's usually what most CS majors take. 
 
 **Other tips:**
 
@@ -99,8 +98,8 @@ You can accomplish all three things if you go to HACKATHONS. Complete your proje
    * [Letters & Science CS - Bachelors of Art](https://eecs.berkeley.edu/academics/undergraduate/cs-ba)
 * UCLA - [CS | Computer Science](https://www.cs.ucla.edu/#)
 * UCSD - [CS](https://cse.ucsd.edu/undergraduate/prospectivestudents)
-* UC Davis -
-* UC Irvine -
+* UC Davis - 
+* UC Irvine - 
 * UCSC -
 * UCSB -
 * SJSU -
@@ -120,15 +119,15 @@ You can only tag into UC Merced & UC Riverside.
 **Clubs:**
 
 * Developer's Guild: [Website](https://www.da-developers.dev/) | Developer’s Guild is the largest computer science club at De Anza college. Members at Developer’s Guild learn various computer science concepts by building real world projects.
-* WICS - Women in Computer Science: [Linktree](https://linktr.ee/deanzawics) | WICS provide insights into career opportunities by hosting guest speakers from the field, and we discuss knowledge regarding computer science.  Open to all students regardless of age, gender, or major.
-* Competitive Programming: [Discord Server](https://discord.gg/khWAxUHMkM) | Description forthcoming.
-* Palgorithm:  [Email](mailto:palgorithm.deanza@gmail.com) | This club focuses on working on one project each quarter using python.
-* Foothill Computer Science Club: [Website](https://foothillcs.club/) | [Discord Server](https://discord.gg/graRNeE) | Description forthcoming.
+* WiCS - Women in Computer Science: [Linktree](https://linktr.ee/deanzawics) | WiCS provide insights into career opportunities by hosting guest speakers from the field, and we discuss knowledge regarding computer science.  Open to all students regardless of age, gender, or major.
+* Competitive Programming: [Discord Server](https://discord.gg/khWAxUHMkM) | Group practice and discussion for competitive programming questions standard to the ACM. We help register members into programming competitions representing De Anza College.
+* Palgorithm: Email:palgorithm.deanza@gmail.com | This club focuses on working on one project each quarter using python.
+* Foothill Computer Science Club: [Website](https://foothillcs.club/) | [Discord Server](https://discord.gg/graRNeE) | A friendly community of students and alumni to share and discuss concepts, ideas, and projects, with regular workshops and hackathons to promote fun and practical applications of computer science. Everyone from beginners to pros are welcome!
 
 **Other:**
 
 * [Other clubs at De Anza](https://www.deanza.edu/clubs/club-list.html) Don't be a one-trick pony!
-* Teaching Assistant -
+* Teaching Assistant - 
 * **De Anza Student Government** (DASG): The student government is composed of several internal committees that each tackle different goals on behalf of the greater student body. The student government oversees a 1 million dollar budget that funds various programs that benefit all students. These are four committees recommended for CS students:
    * **Student Feedback Committee** | [Link](https://www.deanza.edu/dasg/committees/studentfeedback/) | The goal of this committee is to design and implement a feedback system that resembles UCSD's CAPE system.
    * **Marketing Committee** |[Link](https://www.deanza.edu/dasg/committees/marketing/) |  The marketing committee's main responsibility is to share and promote events that DASG create and share information about what projects the DASG senate is working on. This committee is in charge of all DASG social media accounts (IG, FB) Currently, they are working on a Canvas shell page.
@@ -137,7 +136,7 @@ You can only tag into UC Merced & UC Riverside.
 
 **Off Campus:**
 
-* MLH.io Major League Hacking
+* MLH.io Major League Hacking 
 * SacHacks Hackathon: [Website](https://sachacks.io/) | [Instagram](https://www.instagram.com/sachacks/) \- This hackathon is hosted by a club at UC Davis that is open to all community college students. This usually takes place during the first quarter of the year (January - March).
 * LoveLace Hackathon: [Website](https://sachacks.io/lovelace) \- This hackathon is hosted by a club at UC Davis (Women in Computer Science - UC Davis)
 
@@ -151,8 +150,9 @@ You can only tag into UC Merced & UC Riverside.
 * GitHub Course [List](https://github.com/ossu/computer-science) \- If you want to learn coding independently while sticking close to college curriculum, this website is recommended for you. Special thanks to Foothill CS club for the suggestion.
 * [https://www.levels.fyi](https://www.levels.fyi) \- Anonymously self-reported salaries from top tech companies.
 * Freecodecamp.org free resource to learn coding.
-* [DigitalNest](digitalnest.org) (Santa Cruz county / Monterrey County only): This is a program that focuses on helping minorities break into the tech industry.
+* [DigitalNest](https://digitalnest.org) (Santa Cruz county / Monterrey County only): This is a program that focuses on helping minorities break into the tech industry.
+* C++ Book [Recommended](https://www.stroustrup.com/programming.html)
 
 ## Special Thanks
 
-The following information has been generously provided by several student members of the Foothill-De Anza community. Special thanks to Unofficial De Anza STEM discord users; Chess Hobo, Anonmoly, Batman, Manual and Zesty. Thanks to Foothill CS Club discord users; Madhav, Fire, JakeS & Chris. Special thank you to everyone I asked to proofread this page to make sure all of the information is correct and helpful for incoming students. Without you, this page would not be possible.
+The following information has been generously provided by several student members of the Foothill-De Anza community. Special thanks to Unofficial De Anza STEM discord users; Chess Hobo, Anonmoly, Batman, Manual and Zesty. Thank you to De Anza Discord user Manuel and to Perfect for developing a discord wiki bot that will link to this page on demand. Thanks to Foothill CS Club discord users; Madhav, Fire, JakeS & Chris. Special thank you to everyone I asked to proofread this page to make sure all of the information is correct and helpful for incoming students. Without you, this page would not be possible.
